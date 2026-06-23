@@ -5,3 +5,5 @@ networkx
 numpy
 pandas
 jupyter
+pytest
+httpx
